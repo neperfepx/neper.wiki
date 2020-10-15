@@ -36,16 +36,16 @@ Additional options may be useful:
 
 Grain centroids and sizes can be specified using `-morpho "centroidsize:(file_name)"`. `file_name` is typically formatted by providing the grain centroids (2 entries in 2D, 3 entries in 3D) and volumes of the grains on successive lines. An example for 10 grains in 3D is
 ```
-0.372 0.137 0.487 0.111
-0.421 0.308 0.125 0.121
-0.184 0.790 0.270 0.091
-0.497 0.878 0.618 0.070
-0.223 0.709 0.804 0.094
-0.768 0.461 0.865 0.130
-0.159 0.256 0.763 0.079
-0.723 0.767 0.130 0.068
-0.912 0.552 0.341 0.080
-0.649 0.457 0.505 0.155
+0.100 0.119 0.557 0.013
+0.259 0.142 0.201 0.060
+0.139 0.375 0.321 0.040
+0.386 0.411 0.587 0.009
+0.133 0.369 0.777 0.030
+0.379 0.259 0.860 0.035
+0.130 0.109 0.850 0.018
+0.385 0.407 0.125 0.012
+0.418 0.382 0.375 0.008
+0.363 0.146 0.576 0.025
 
 ```
 :mega: The data can be space or tab delimited.
