@@ -192,7 +192,7 @@ A tessellation can be meshed into finite elements using `neper -M`. The meshing 
 - `-rcl` (or `cl`) specifies the relative (or absolute) element characteristic length
 - `-order` specifies the order of the elements
 
-:warning: Many other options are available.
+:mega: Many other options are available.
 
 An example is
 ```
