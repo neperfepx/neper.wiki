@@ -18,9 +18,7 @@ The input data are no more than what the user should know about the data set:
 
 :mega: Providing crystal orientations is optional in the sense that they do not influence tessellation generation. However, when provided, they are copied to the tessellation (and then pushed to the mesh).
 
-## Neper commands
-
-### Tessellation generation
+## Tessellation generation
 
 A tessellation can be generated using `neper -T`. The input listed above must be specified using the following options:
 - `-n` specifies the number of grains
@@ -34,7 +32,7 @@ Additional options may be useful:
 
 :warning: Most options are assigned default values. `-dim` defaults to 3 and is therefore needed only if the actual dimension is 2.
 
-#### Grain information
+### Grain information
 
 Grain centroids and sizes can be specified using `-morpho "centroidsize:(file_name)"`. `file_name` is typically formatted by providing the grain centroids (2 entries in 2D, 3 entries in 3D) and volumes of the grains on successive lines. An example for 10 grains in 3D is
 ```
@@ -52,8 +50,38 @@ Grain centroids and sizes can be specified using `-morpho "centroidsize:(file_na
 ```
 :mega: The data can be space or tab delimited.
 
-:mega: The values of `-n` and `-dim` must be in accordance with the value of `-morpho`.  Some bash magic can be used to define them automatically (e.g. `wc -l file_name | awk '{print $1}'` for `-n`).
+:warning: The values of `-n` and `-dim` must be consistent with the value of `-morpho`.  Some bash magic can be used to define them automatically (e.g. `wc -l file_name | awk '{print $1}'` for `-n`).
 
-#### Sample information
+### Sample information
 
 The domain must be convex and can be most commonly defined as either a cuboid (using `cube(...)`), a cylinder or any other prism (using `cylinder(...)`) (use `square` or `circle` in 2D). More complex domains can be defined through a series of "cutting planes" (using `planes(...)`).
+
+:warning: By default, a domain have minimal x, y and z coordinates of 0, but the domain can also be translated, by appending `:translate(...)`. (It can also be rotated by appending `:rotate(...)` or scaled by appending `:scale(...)`.)
+
+:warning: The value of `-dim` must be consistent with the value of `-domain`.
+
+### Visualizing the input data set
+
+:mega: This is entirely optional and only intended to validation.
+
+Before the tessellation is generated, it can be safe to visualize the data set.  This can be done as follows:
+- Generate a 1-grain tessellation that defines the domain using, for example,
+```
+$ neper -T -n 1 -domain "cube(0.5,0.5,1)" -o domain
+```
+- Visualize both the domain (defined in `domain.tess`) and the grain centroids (written in file `coo_file`) using, for example
+```
+$ neper -V domain.tess,coo_file -datacelltrs 0.5 -datapointrad 0.1 -print img
+```
+![image](https://user-images.githubusercontent.com/2659376/96123434-165d7f00-0ef3-11eb-9e5d-4691a2d517ec.png
+This example case looks properly formatted as the grain centroids lie in the domain.
+
+:warning: The grain centroids must be written with 3 coordinates.
+
+- Visualize both the domain (defined in `domain.tess`) and the grain centroids (written in file `coo_file`) and *radii* (written in file `rad_file`) using, for example
+```
+$ neper -V domain.tess,coo_file -datacelltrs 0.5 -datapointrad file (`rad_file`) -print img
+```
+![image](https://user-images.githubusercontent.com/2659376/96127858-d7c8c400-0ef4-11eb-8015-553f348afee2.png)
+
+Again, this example case looks properly formatted as the grains (visualized as spheres) fit the domain.
