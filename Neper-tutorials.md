@@ -1,1 +1,0 @@
-This wiki is populated over time with Neper tutorials based on (real-life) user applications.
