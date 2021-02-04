@@ -21,3 +21,11 @@ Polycrystal volumes are generally written as a binary file that contains, for ea
   *file foo.dat
 ***end
 ```
+
+It is possible to make the tesr file a standalone file that includes the data, as follows:
+
+```
+neper -S -loadtess foo.tesr -for tesr
+```
+
+The data can be encoded as ASCII or binary (e.g. 16-bit) using `-tesrformat ascii` or `-tesrformat binary16`, respectively.
