@@ -22,7 +22,7 @@ Polycrystal volumes are generally written as a binary file that contains, for ea
 ***end
 ```
 
-It is possible to make the tesr file a standalone file that includes the data, as follows:
+It is possible to make the tesr file a standalone file that includes the data previously read from `foo.dat`, as follows:
 
 ```
 neper -S -loadtess foo.tesr -for tesr
