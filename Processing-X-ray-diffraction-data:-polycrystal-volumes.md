@@ -59,5 +59,6 @@ $ neper -T -loadtesr foo.tesr -transform "crop(cube(xmin,xmax,ymin,ymax,zmin,zma
 where `xmin`, etc. are actual, physical coordinates.
 
 :mega: `-transform crop` can use other primitives, and it sets all voxels out of the specified primitive to 0.
+
 :mega: Rerun `-transform autocrop,renumber` to get a well-formatted file (see above).
 
