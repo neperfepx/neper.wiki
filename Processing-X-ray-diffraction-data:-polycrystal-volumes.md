@@ -57,3 +57,6 @@ $ neper -T -loadtesr foo.tesr -transform "crop(cube(xmin,xmax,ymin,ymax,zmin,zma
 ```
 
 where `xmin`, etc. are actual, physical coordinates.
+
+:mega: Rerun `-transform autocrop,renumber` to get a well-formatted file (see above).
+
