@@ -62,3 +62,10 @@ where `xmin`, etc. are actual, physical coordinates.
 
 :mega: Rerun `-transform autocrop,renumber` to get a well-formatted file (see above).
 
+### Cleaning further the tesr
+
+Several other transformations can be used:
+
+- `grow` grows all cells until they fit the entire domain;
+- `rmsat` removes the cell "satellites", i.e. parts that are disconnected from the cell bulk (DCT generally does not generate satellites).
+
