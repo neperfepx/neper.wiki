@@ -34,7 +34,7 @@ The data can be encoded as ASCII or binary (e.g. 16-bit) using `-tesrformat asci
 
 ## Cleaning a tesr
 
-:mega: A tesr can be processed using `-transform`. See the documentation for the full list of transformations.
+:mega: A tesr can be processed by loading it using `-loadtesr` and applying transformation using `-transform` (see the [PDF documentation](https://neper.info/docs/neper.pdf) for the full list of transformations). It is generally a good idea to write to a different file, using `-o`.
 
 At this point, the tesr generally contains a relatively large empty volume around the tessellation (which leads to a larger file), and the cells may not by numbered contiguously from 1 (in the `**data` field). This can be fixed as follows:
 
