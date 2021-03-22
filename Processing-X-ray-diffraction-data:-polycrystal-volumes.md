@@ -71,6 +71,4 @@ Several other transformations can be used:
 
 ### Defining the domain (if it is not the whole tesr)
 
-If the tesr is contained within a volume smaller than the raster (e.g., a cylinder), it is necessary to define its domain. This is necessary to clean the tesr further (make it fill its actual domain), and it will also be necessary to generate a `tess` file from the `tesr`.
-
-This is probably the most tedious step of the whole process.
+> If the tesr is contained within a volume smaller than the raster (e.g., a cylinder), it is necessary to define its domain. This is necessary to clean the tesr further (make it fill its actual domain), and it will also be necessary to generate a `tess` file from the `tesr`. This is probably the most tedious step of the whole process.
