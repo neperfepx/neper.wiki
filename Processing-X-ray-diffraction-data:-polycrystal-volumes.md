@@ -45,9 +45,9 @@ $ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -print foo
 The above command generates an "isoparametric" view of the tesr.  It is also possible to get views along the coordinate axes as follows (in these cases, we use an orthographic camera projection):
 
 ```
-$ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -cameraprojection orthographic -cameracoo 7:y:z -print foo-x
-$ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -cameraprojection orthographic -cameracoo x:7:z -print foo-y
-$ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -cameraprojection orthographic -cameracoo x:y:7 -print foo-z
+$ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -cameraproj orthographic -cameracoo 7:y:z -print foo-x
+$ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -cameraproj orthographic -cameracoo x:7:z -print foo-y
+$ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -cameraproj orthographic -cameracoo x:y:7 -print foo-z
 ```
 
 ## Cleaning a tesr
