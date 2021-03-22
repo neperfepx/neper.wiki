@@ -50,7 +50,7 @@ $ neper -T -loadtesr foo.tesr -transform autocrop,renumber
 
 ### Tesr trimming
 
-In the case where the tesr shows irregular shapes at its surface, it may be useful to further trim it.  Sometimes, this may be used simply to make the top and bottom surfaces perfectly flat.  This can be done as follows (for a cube):
+In the case where the tesr shows irregular shapes at its surface, it may be useful to further trim it.  Sometimes, this may be simply used to make the top and bottom surfaces perfectly flat.  This can be done as follows (to trim the tesr using a cube):
 
 ```
 $ neper -T -loadtesr foo.tesr -transform "crop(cube(xmin,xmax,ymin,ymax,zmin,zmax))"
@@ -58,6 +58,6 @@ $ neper -T -loadtesr foo.tesr -transform "crop(cube(xmin,xmax,ymin,ymax,zmin,zma
 
 where `xmin`, etc. are actual, physical coordinates.
 
-:mega: `-transform crop` sets all voxels out of the specified primitive to 0.
+:mega: `-transform crop` can use other primitives, and it sets all voxels out of the specified primitive to 0.
 :mega: Rerun `-transform autocrop,renumber` to get a well-formatted file (see above).
 
