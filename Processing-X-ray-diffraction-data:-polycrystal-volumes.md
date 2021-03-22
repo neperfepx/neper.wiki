@@ -50,6 +50,8 @@ $ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -cameraproj orthographic -
 $ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -cameraproj orthographic -cameracoo x:y:7 -print foo-z
 ```
 
+:mega: See options starting by `-camera` to fine-tune the visualization.
+
 ## Cleaning a tesr
 
 > A tesr can be processed by loading it using `-loadtesr` and applying transformation using `-transform` (see the [PDF documentation](https://neper.info/docs/neper.pdf) for the full list of transformations). It is generally a good idea to write to a different file, using `-o`.
