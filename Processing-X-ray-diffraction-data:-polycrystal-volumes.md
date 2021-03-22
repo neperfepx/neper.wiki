@@ -4,7 +4,7 @@
 
 Methods such as diffraction contrast tomography (DCT) provides 3D polycrystal maps.  Neper can read in such maps and process them in different ways.  Most notably, it can generate the *optimal tessellation* (made of convex cells) that corresponds to such a data set. The tessellation can be meshed (for FEM simulations). This is described step by step in the following.
 
-## Reading raw data files
+## Creating a tesr from raw data files
 
 Polycrystal volumes are generally written as a binary file that contains, for each voxel, the id of the corresponding grain.  The grains ids can have any strictly positive values, while 0 represents empty voxels.  The data file produced at the Materials science beamline of ESRF (ID11) generally is a 16-bit `.dat` binary file.  Let us consider a polycrystal volume that has 200 x 200 x 100 voxels of size 5 microns, and the file is named `foo.dat`. The data can be read in Neper as a tesr file, named e.g. `foo.tesr`, with the following content:
 
