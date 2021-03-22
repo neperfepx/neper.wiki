@@ -66,6 +66,6 @@ where `xmin`, etc. are actual, physical coordinates.
 
 Several other transformations can be used:
 
-- `grow` grows all cells until they fit the entire domain;
+- `grow` grows all cells until they fit the entire domain (assuming the tesr should fit the entire domain; if it should fit a different volume, see below);
 - `rmsat` removes the cell "satellites", i.e. parts that are disconnected from the cell bulk (DCT generally does not generate satellites).
 
