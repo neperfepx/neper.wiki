@@ -117,4 +117,9 @@ $ neper -V domain.tess -datacelltrs 0.5 -imageformat pov:objects -print domain
 2. Print both the tesr and the domain as a single PNG:
 ```
 $ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -includepov domain.pov -print foo
+$ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -includepov domain.pov -cameraproj orthographic -cameracoo 7:y:z -print foo-x
+$ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -includepov domain.pov -cameraproj orthographic -cameracoo x:7:z -print foo-y
+$ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -includepov domain.pov -cameraproj orthographic -cameracoo x:y:7 -print foo-z
 ```
+
+From the different views, it should be possible for you to adjust the domain size and position.
