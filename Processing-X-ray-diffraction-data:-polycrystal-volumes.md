@@ -37,7 +37,7 @@ The data can be encoded as ASCII or binary (e.g. 16-bit) using `-tesrformat asci
 At this point, the tesr generally contains a relatively large empty volume around the tessellation (which leads to a larger file), and the cells may not by numbered contiguously from 1 (in the `**data` field). This can be fixed as follows:
 
 ```
-$ neper -T -loadtesr foo.tesr -transform "autocrop,renumber"
+$ neper -T -loadtesr foo.tesr -transform autocrop,renumber
 ```
 
 :mega: `autocrop` generates a `**general/*origin` section, thanks to which the voxel coordinates are retained.
