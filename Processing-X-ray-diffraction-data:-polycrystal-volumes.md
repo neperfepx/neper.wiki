@@ -32,6 +32,12 @@ The data can be encoded as ASCII or binary (e.g. 16-bit) using `-tesrformat asci
 
 :mega: Binary files are lighter and faster to parse.
 
+:mega: The tesr can then be visualized using `-V`:
+
+```
+$ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -print foo
+```
+
 ## Cleaning a tesr
 
 > A tesr can be processed by loading it using `-loadtesr` and applying transformation using `-transform` (see the [PDF documentation](https://neper.info/docs/neper.pdf) for the full list of transformations). It is generally a good idea to write to a different file, using `-o`.
@@ -74,3 +80,4 @@ Several other transformations can be used:
 > A tesr is generally contained within a volume smaller than the whole raster (e.g., a cylinder), in which case it is necessary to define its domain. This is necessary to clean the tesr further (make it fill its actual domain), and it will also be necessary to generate a `tess` file from the tesr. This is certainly the most tedious part of the whole process.
 
 :mega: At this stage, the domain must be convex. A non-convex domain can be obtained later.
+
