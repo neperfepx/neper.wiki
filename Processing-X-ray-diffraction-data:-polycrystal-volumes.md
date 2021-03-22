@@ -40,8 +40,6 @@ The tesr can then be visualized using `-V`.  It is generally useful to hide voxe
 $ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -print foo
 ```
 
-:mega: Voxels can be colored based on the identifiers using `-datacellcol id` or their orientations using `-datacellcol ori`.
-
 The above command generates an "isoparametric" view of the tesr.  It is also possible to get views along the coordinate axes as follows (in these cases, we use an orthographic camera projection):
 
 ```
@@ -51,6 +49,8 @@ $ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -cameraproj orthographic -
 ```
 
 :mega: See options starting by `-camera` to fine-tune the visualization.
+:mega: Voxels can be colored based on the identifiers using `-datacellcol id` or their orientations using `-datacellcol ori`.
+:mega: This will be useful later, for defining the domain.
 
 ## Cleaning a tesr
 
