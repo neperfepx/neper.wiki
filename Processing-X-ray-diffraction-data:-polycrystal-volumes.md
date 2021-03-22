@@ -122,4 +122,4 @@ $ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -includepov domain.pov -ca
 $ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -includepov domain.pov -cameraproj orthographic -cameracoo x:y:7 -print foo-z
 ```
 
-From the different views, it should be possible for you to adjust the domain size and position.
+From the different views, it should be possible for you to adjust the domain size and position. The domain should closely fit the tesr.
