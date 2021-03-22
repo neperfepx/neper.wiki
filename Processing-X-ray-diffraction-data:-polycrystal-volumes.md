@@ -32,10 +32,22 @@ The data can be encoded as ASCII or binary (e.g. 16-bit) using `-tesrformat asci
 
 :mega: Binary files are lighter and faster to parse.
 
-:mega: The tesr can then be visualized using `-V`:
+## Visualizing a tesr
+
+The tesr can then be visualized using `-V`.  It is generally useful to hide voxel edges using `-datavoxedgerad 0`:
 
 ```
 $ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -print foo
+```
+
+:mega: Voxels can be colored using the identifiers using `-datacellcol id` or their orientations using `-datacellcol ori`.
+
+The above command generates an "isoparametric" view of the tesr.  It is also possible to get views along the coordinate axes as follows (in these cases, we use an orthographic camera projection):
+
+```
+$ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -cameraprojection orthographic -cameracoo 7:y:z -print foo-x
+$ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -cameraprojection orthographic -cameracoo x:7:z -print foo-y
+$ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -cameraprojection orthographic -cameracoo x:y:7 -print foo-z
 ```
 
 ## Cleaning a tesr
