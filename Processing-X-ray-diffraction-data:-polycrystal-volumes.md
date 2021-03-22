@@ -72,3 +72,5 @@ Several other transformations can be used:
 ### Defining the domain (if different from the whole raster)
 
 > A tesr is generally contained within a volume smaller than the whole raster (e.g., a cylinder), in which case it is necessary to define its domain. This is necessary to clean the tesr further (make it fill its actual domain), and it will also be necessary to generate a `tess` file from the tesr. This is certainly the most tedious part of the whole process.
+
+:mega: At this stage, the domain must be convex. A non-convex domain can be obtained later.
