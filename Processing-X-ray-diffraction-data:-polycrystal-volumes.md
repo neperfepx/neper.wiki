@@ -42,6 +42,6 @@ At this point, the tesr generally contains a relatively large empty volume aroun
 $ neper -T -loadtesr foo.tesr -transform autocrop,renumber
 ```
 
- `autocrop` generates a `**general/*origin` section, thanks to which the voxel coordinates are retained.
+:mega: `autocrop` generates a `**general/*origin` section, thanks to which the voxel coordinates are retained.
 
 :mega: `renumber` makes it so that the cells are numbered contiguously from 1 in the `*data` section, but the actual identifiers are recorded in the `**cell/*id` section.
