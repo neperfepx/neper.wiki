@@ -36,7 +36,9 @@ The data can be encoded as ASCII or binary (e.g. 16-bit) using `-tesrformat asci
 
 > A tesr can be processed by loading it using `-loadtesr` and applying transformation using `-transform` (see the [PDF documentation](https://neper.info/docs/neper.pdf) for the full list of transformations). It is generally a good idea to write to a different file, using `-o`.
 
-At this point, the tesr generally contains a relatively large empty volume around the tessellation (which leads to a larger file), and the cells may not by numbered contiguously from 1 (in the `**data` field). This can be fixed as follows:
+### Raster trimming and cell renumbering
+
+At this point, a tesr generally contains a relatively large empty volume around the tessellation (which leads to a larger file), and the cells may not by numbered contiguously from 1 (in the `**data` field). This can be fixed as follows:
 
 ```
 $ neper -T -loadtesr foo.tesr -transform autocrop,renumber
@@ -45,3 +47,13 @@ $ neper -T -loadtesr foo.tesr -transform autocrop,renumber
 :mega: `autocrop` generates a `**general/*origin` section, thanks to which the voxel coordinates are retained.
 
 :mega: `renumber` makes it so that the cells are numbered contiguously from 1 in the `*data` section, but the actual identifiers are recorded in the `**cell/*id` section.
+
+### Tesr trimming
+
+In the case where the tesr shows irregular shapes at its surface, it may be useful to further trim it.  Sometimes, this may be used simply to make the top and bottom surfaces perfectly flat.  This can be done as follows (for a cube):
+
+```
+$ neper -T -loadtesr foo.tesr -transform "crop(cube(xmin,xmax,ymin,ymax,zmin,zmax))"
+```
+
+where `xmin`, etc. are actual, physical coordinates.
