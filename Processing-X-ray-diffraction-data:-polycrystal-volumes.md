@@ -104,11 +104,16 @@ where the ellipses must be replaced by numerical values.
 
 An image of the domain can be generated as follows:
 ```
+$ neper -V domain.tess -datacelltrs 0.5 -print domain
+```
+
 It is possible to superimpose the tesr and the domain as follows.
+
 1. Print the domain at the `pov:objects` format:
 ```
 $ neper -V domain.tess -datacelltrs 0.5 -imageformat pov:objects -print domain
 ```
+
 2. Print both the tesr and the domain as a single PNG:
 ```
 $ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -includepov domain.pov -print foo
