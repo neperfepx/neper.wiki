@@ -96,3 +96,20 @@ Several other transformations can be used:
 :mega: At this stage, the domain must be convex. A non-convex domain can be obtained later.
 
 A good first guess for a cubic domain can be obtained from the sizes of the tesr along the coordinate axes (and the origin). These can be obtained using `-stattesr rastersizex,rastersizey,rastersizez,originx,originy,originz` or, simply, from the top lines of the `tesr` file.
+A domain with this size (at at this position) can be obtained as follows:
+```
+$ neper -T -n 1 -domain "cube(...,...,...):translate(...,...,...)" -o domain
+```
+where the ellipses must be replaced by numerical values.
+
+An image of the domain can be generated as follows:
+```
+It is possible to superimpose the tesr and the domain as follows.
+1. Print the domain at the `pov:objects` format:
+```
+$ neper -V domain.tess -datacelltrs 0.5 -imageformat pov:objects -print domain
+```
+2. Print both the tesr and the domain as a single PNG:
+```
+$ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -includepov domain.pov -print foo
+```
