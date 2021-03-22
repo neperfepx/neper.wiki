@@ -40,7 +40,7 @@ The tesr can then be visualized using `-V`.  It is generally useful to hide voxe
 $ neper -V foo.tesr -datacellcol id -datavoxedgerad 0 -print foo
 ```
 
-:mega: Voxels can be colored using the identifiers using `-datacellcol id` or their orientations using `-datacellcol ori`.
+:mega: Voxels can be colored based on the identifiers using `-datacellcol id` or their orientations using `-datacellcol ori`.
 
 The above command generates an "isoparametric" view of the tesr.  It is also possible to get views along the coordinate axes as follows (in these cases, we use an orthographic camera projection):
 
@@ -95,3 +95,4 @@ Several other transformations can be used:
 
 :mega: At this stage, the domain must be convex. A non-convex domain can be obtained later.
 
+A good first guess for a cubic domain can be obtained from the sizes of the tesr along the coordinate axes (and the origin). These can be obtained using `-stattesr rastersizex,rastersizey,rastersizez,originx,originy,originz` or, simply, from the top lines of the `tesr` file.
