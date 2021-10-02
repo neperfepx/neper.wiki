@@ -74,6 +74,7 @@ $ neper -T -n 1 -domain "cube(0.5,0.5,1)" -o domain
 $ neper -V domain.tess,coo_file -datacelltrs 0.5 -datapointrad 0.1 -print img
 ```
 ![image](https://user-images.githubusercontent.com/2659376/96123434-165d7f00-0ef3-11eb-9e5d-4691a2d517ec.png)
+
 This example case looks properly formatted as the grain centroids lie in the domain.
 
 :warning: The grain centroids must be written with 3 coordinates.
